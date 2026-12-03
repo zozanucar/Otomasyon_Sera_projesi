@@ -1,0 +1,19 @@
+# STM32CubeIDE çalışma alanı ayarları (her bilgisayarda kendisi oluşturur)
+.metadata/
+
+# Derleme çıktıları (kod derlenince yeniden oluşur)
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
