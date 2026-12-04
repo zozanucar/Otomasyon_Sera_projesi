@@ -78,5 +78,6 @@ target_blackpill/     # Ekran + alarm kartı (STM32F411)
    git clone https://github.com/zozanucar/Otomasyon_Sera_projesi.git
    ```
 2. STM32CubeIDE'de `HackathZee_Sera` ve `target_blackpill` klasörlerini **File → Import → Existing Projects into Workspace** ile aç.
-3. `Core/Inc/secure_link_config.h` dosyasındaki Wi-Fi adı, şifre ve eşleşme anahtarını kendine göre değiştir. Bu dosya iki kartta da aynı olmalı.
+3. Her iki projede `Core/Inc/secure_link_config.example.h` dosyasını aynı klasöre `secure_link_config.h` adıyla kopyala. İçindeki Wi-Fi adı, şifre ve eşleşme anahtarını doldur. Değerler iki kartta da aynı olmalı.
+   > Bu dosya şifre içerdiği için `.gitignore` ile repodan hariç tutuluyor, GitHub'a yüklenmez.
 4. Her projeyi derleyip kendi kartına yükle (Run → Debug veya Run).

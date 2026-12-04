@@ -17,3 +17,6 @@ Release/
 # İşletim sistemi dosyaları
 .DS_Store
 Thumbs.db
+
+# Şifre ve anahtar içeren gerçek ayar dosyası (şablonu: secure_link_config.example.h)
+secure_link_config.h
